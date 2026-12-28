@@ -50,17 +50,3 @@ function App() {
 }
 
 export default App;
-<footer
-  style={{
-    textAlign: "center",
-    padding: "12px 16px",
-    borderTop: "1px solid #e5e7eb",
-    fontSize: "14px",
-    color: "#4b5563",
-    backgroundColor: "#ffffff",
-    marginTop: "auto",
-  }}
->
-  Submitted by <strong>Adarsh Singh</strong> | Roll No:{"2500320100061 "}
-  <strong>APNA_ROLL_NO</strong>
-</footer>;
